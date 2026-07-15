@@ -1,39 +1,101 @@
-# CLI
-brew "git"
-brew "neovim"
-brew "tmux"
-brew "ripgrep"
-brew "fzf"
-brew "zoxide"
-brew "eza"
-brew "bat"
-brew "fd"
-brew "lazygit"
-brew "jq"
-brew "zsh-autosuggestions"
-brew "zsh-syntax-highlighting"
+# ==============================================================================
+# 🗂️ TAPS & REPOSITORIES
+# ==============================================================================
+tap "homebrew/bundle"
+tap "can1357/tap" # oh-my-pi
+tap "jesseduffield/lazydocker"
+tap "oven-sh/bun"
+tap "shivammathur/php"
 
-# Dev
-brew "node"
-brew "go"
+# ==============================================================================
+# 💻 CLI TOOLS (Core Utilities & Modern Alternatives)
+# ==============================================================================
+brew "bat"                         # Modern cat
+brew "btop"                        # Resource monitor
+brew "chezmoi"                     # Dotfiles manager
+brew "eza"                         # Modern ls
+brew "fd"                          # Modern find
+brew "fzf"                         # Fuzzy finder
+brew "gnu-sed"                     # GNU version of sed
+brew "jq"                          # JSON processor
+brew "pv"                          # Pipe progress monitor
+brew "ripgrep"                     # Modern grep
+brew "tree"                        # Directory structure tree
+brew "zoxide"                      # Smarter cd command
+
+# ==============================================================================
+# 🛠️ DEVELOPER TOOLS & LANGUAGES
+# ==============================================================================
+
+# Databases & Caching
 brew "mysql@8.0"
 brew "redis"
+brew "lazysql"                     # TUI Database manager
+
+# Containers
+brew "colima", restart_service: :changed
 brew "docker"
+brew "docker-compose"
+brew "jesseduffield/lazydocker/lazydocker", trusted: true
+
+# PHP Ecosystem
+brew "shivammathur/php/php", trusted: true
 brew "composer"
-brew "shivammathur/php/php"
 brew "symfony-cli"
 
-# Shell
-brew "starship"
+# Go Ecosystem
+brew "go"
+brew "golangci-lint"
 
-# GUI
+# Node & JS Ecosystem
+brew "node"
+brew "yarn"
+brew "oven-sh/bun/bun", trusted: true
+
+# ==============================================================================
+# 🤖 AI & CODING AGENTS
+# ==============================================================================
+brew "hunk"                        # Diff viewer for agent-authored changesets
+brew "can1357/tap/omp", trusted: true
+
+# ==============================================================================
+# 🐚 SHELL & EDITOR (Zsh & Editors)
+# ==============================================================================
+brew "neovim"                      # Text editor
+brew "tmux"                        # Terminal multiplexer
+brew "lazygit"                     # TUI for Git
+brew "starship"                    # Cross-shell prompt
+brew "zsh-autosuggestions"         # Auto-suggestions for Zsh
+brew "zsh-syntax-highlighting"     # Syntax highlighting for Zsh
+
+# ==============================================================================
+# 🖥️ GUI APPLICATIONS (Casks)
+# ==============================================================================
+
+# Browsers & Communication
 cask "firefox"
 cask "brave-browser"
-cask "raycast"
-cask "ghostty"
-cask "jetbrains-toolbox"
-cask "heynote"
-cask "hyperkey"
+cask "slack"
 
-# Fonts
+# Terminals
+cask "ghostty"
+
+# Dev Tools (GUI)
+cask "jetbrains-toolbox"           # JetBrains IDE manager
+cask "mitmproxy"                   # HTTP/S traffic interceptor
+
+# Productivity & Utilities
+cask "raycast"                     # Launcher / Spotlight replacement
+cask "heynote"                     # Developer scratchpad
+cask "hyperkey"                    # Caps Lock remap tool
+
+# ==============================================================================
+# fonts FONTS (Nerd Fonts)
+# ==============================================================================
+cask "font-fira-code-nerd-font"
 cask "font-jetbrains-mono-nerd-font"
+
+# ==============================================================================
+# 📦 EXTERNAL PACKAGE MANAGERS (Go & NPM)
+# ==============================================================================
+npm "pi-caveman"
