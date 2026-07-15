@@ -8,11 +8,16 @@ if initialize_session "dkt"; then
 
   # Create a new window inline within session layout definition.
   new_window "code"
-  split_v 20
+  split_v 50
   select_pane 1
   run_cmd "lazygit"
   split_h 50
-  run_cmd "oc"
+  select_pane 2
+  run_cmd "omp"
+  select_pane 3
+  split_h 50
+  select_pane 3
+  run_cmd "hunk diff"
 
   new_window "log"
   split_h 50
