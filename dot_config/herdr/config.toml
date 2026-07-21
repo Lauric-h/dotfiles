@@ -1,0 +1,22 @@
+[terminal]
+new_cwd = "current"
+
+[keys]
+prefix = "ctrl+a"
+goto = "prefix+g"
+new_tab = "prefix+c"
+next_tab = "prefix+n"
+previous_tab = "prefix+p"
+focus_pane_left = "prefix+h"
+navigate_pane_down = "ctrl+j"
+split_horizontal = "prefix+minus"
+zoom="prefix+m"
+copy_mode="prefix+alt+c"
+
+[[keys.command]]
+key = "prefix+t"
+type = "popup"
+command = "exec \"${SHELL:-sh}\""
+description = "open scratch terminal"
+width = "80%"
+height = "80%"
