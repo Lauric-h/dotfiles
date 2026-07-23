@@ -57,6 +57,7 @@ brew "oven-sh/bun/bun", trusted: true
 # ==============================================================================
 brew "hunk"                        # Diff viewer for agent-authored changesets
 brew "can1357/tap/omp", trusted: true
+brew "herdr"
 
 # ==============================================================================
 # 🐚 SHELL & EDITOR (Zsh & Editors)

@@ -1,5 +1,6 @@
+onboarding = false
 [terminal]
-new_cwd = "current"
+new_cwd = "follow"
 
 [keys]
 prefix = "ctrl+a"
@@ -9,9 +10,18 @@ next_tab = "prefix+n"
 previous_tab = "prefix+p"
 focus_pane_left = "prefix+h"
 navigate_pane_down = "ctrl+j"
-split_horizontal = "prefix+minus"
 zoom="prefix+m"
 copy_mode="prefix+alt+c"
+
+[[keys.bind]]
+key = "prefix+v"
+action = "split_right"
+keep_cwd = true
+
+[[keys.bind]]
+key = "prefix+-"
+action = "split_down"
+keep_cwd = true
 
 [[keys.command]]
 key = "prefix+t"
