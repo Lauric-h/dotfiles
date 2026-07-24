@@ -39,6 +39,17 @@ nvim
 :Lazy update
 ```
 
+Retrieve chezmoi changes:
+```bash
+chezmoi update
+```
+
+Update brew apps:
+```bash
+brew bundle --file=$(chezmoi source-path)/Brewfile
+```
+
+
 ---
 
 ## 📁 Structure
