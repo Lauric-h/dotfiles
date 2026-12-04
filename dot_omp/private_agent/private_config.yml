@@ -1,0 +1,13 @@
+symbolPreset: nerd
+theme:
+  dark: titanium
+setupVersion: 3
+modelRoles:
+  default: github-copilot/gpt-6-luna:high
+composer:
+  shape: box
+dev:
+  autoqaConsent: granted
+hideThinkingBlock: true
+update:
+  auto: true
