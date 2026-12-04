@@ -12,6 +12,15 @@ chezmoi init https://github.com/<your-username>/dotfiles.git
 chezmoi apply
 ```
 
+### Specific installs
+Install ponytail/caveman skills for omp
+```bash
+omp install omp-ponytail-caveman
+# then in omp
+/ponytail install-skills
+/caveman install-skills
+```
+
 ---
 
 ## 📦 Includes
@@ -38,6 +47,17 @@ Update Neovim plugins:
 nvim
 :Lazy update
 ```
+
+Retrieve chezmoi changes:
+```bash
+chezmoi update
+```
+
+Update brew apps:
+```bash
+brew bundle --file=$(chezmoi source-path)/Brewfile
+```
+
 
 ---
 
