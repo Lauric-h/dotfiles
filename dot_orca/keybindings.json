@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "keybindings": {},
+  "platforms": {
+    "darwin": {
+      "app.settings": [
+        "Mod+Comma"
+      ],
+      "tab.rename": [
+        "Cmd+Ctrl+R"
+      ],
+      "sidebar.left.toggle": [
+        "Mod+H"
+      ],
+      "terminal.focusNextPane": [
+        "Mod+BracketRight",
+        "Ctrl+L"
+      ],
+      "terminal.focusPreviousPane": [
+        "Mod+BracketLeft",
+        "Ctrl+H"
+      ],
+      "tab.openQuickCommandsMenu": [
+        "Mod+Shift+C"
+      ]
+    },
+    "linux": {},
+    "win32": {}
+  },
+  "migrations": {
+    "legacySettings": "done"
+  }
+}

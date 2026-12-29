@@ -13,6 +13,19 @@ chezmoi apply
 ```
 
 ### Specific installs
+Apps outside Homebrew (download from their sites): **Rex**, **Orca**.
+
+Agent skills (`~/.agents/skills`, managed by `npx skills`):
+```bash
+npx skills add -g archify.si
+npx skills add -g juliusbrussee/caveman
+npx skills add -g wondelai/skills        # clean-architecture, domain-driven-design, software-design-philosophy
+npx skills add -g vercel-labs/skills     # find-skills
+npx skills add -g DietrichGebert/ponytail
+rex skill setup                          # rex
+# orca-cli, orca-computer-use, orchestration: installed by Orca
+```
+
 Install ponytail/caveman skills for omp
 ```bash
 omp install omp-ponytail-caveman
