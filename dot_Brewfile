@@ -30,8 +30,8 @@ brew "zoxide"                      # Smarter cd command
 # ==============================================================================
 
 # Databases & Caching
-brew "mysql@8.0"
-brew "redis"
+brew "mysql@8.0", start_service: true
+brew "redis", start_service: true
 brew "lazysql"                     # TUI Database manager
 
 # Containers
@@ -41,7 +41,7 @@ brew "docker-compose"
 brew "jesseduffield/lazydocker/lazydocker", trusted: true
 
 # PHP Ecosystem
-brew "shivammathur/php/php", trusted: true
+brew "php@8.5", link: true         # composer pulls latest php as unlinked dependency
 brew "composer"
 brew "symfony-cli"
 
@@ -64,6 +64,7 @@ brew "can1357/tap/omp", trusted: true
 # 🐚 SHELL & EDITOR (Fish & Editors)
 # ==============================================================================
 brew "neovim"                      # Text editor
+brew "tree-sitter-cli"             # Treesitter parsers build (nvim)
 brew "lazygit"                     # TUI for Git
 brew "fish"                        # Shell
 brew "starship"                    # Cross-shell prompt
@@ -83,7 +84,7 @@ cask "jetbrains-toolbox"           # JetBrains IDE manager
 cask "mitmproxy"                   # HTTP/S traffic interceptor
 
 # Productivity & Utilities
-cask "raycast"                     # Launcher / Spotlight replacement
+cask "tinycast"                    # Launcher / Spotlight replacement
 cask "heynote"                     # Developer scratchpad
 cask "hyperkey"                    # Caps Lock remap tool
 

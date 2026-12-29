@@ -26,7 +26,7 @@ omp install omp-ponytail-caveman
 ## 📦 Includes
 
 - fish + Starship + atuin
-- Neovim (lazy.nvim + Treesitter)
+- Neovim (vim.pack + Treesitter)
 - Homebrew packages (PHP, Node, Go, Docker, etc.)
 
 ---
@@ -44,7 +44,7 @@ Update Neovim plugins:
 
 ```bash
 nvim
-:Lazy update
+:lua vim.pack.update()
 ```
 
 Retrieve chezmoi changes:
@@ -54,7 +54,7 @@ chezmoi update
 
 Update brew apps:
 ```bash
-brew bundle --file=$(chezmoi source-path)/Brewfile
+brew bundle --file=~/.Brewfile
 ```
 
 
