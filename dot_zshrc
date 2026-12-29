@@ -121,11 +121,6 @@ alias cat="bat"
 # Use gnu-sed
 export PATH=/opt/homebrew/opt/gnu-sed/libexec/gnubin:$PATH
 
-# Tmuxifier
-export PATH="$HOME/.tmuxifier/bin:$PATH"
-
-eval "$(tmuxifier init -)"
-
 # Zoxide enhance cd - keep in last
 eval "$(zoxide init zsh)"
 

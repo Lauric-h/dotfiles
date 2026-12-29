@@ -27,7 +27,6 @@ omp install omp-ponytail-caveman
 
 - zsh + Starship
 - Neovim (lazy.nvim + Treesitter)
-- Tmux
 - Homebrew packages (PHP, Node, Go, Docker, etc.)
 
 ---
@@ -66,7 +65,6 @@ brew bundle --file=$(chezmoi source-path)/Brewfile
 ```
 dot_config/
 dot_zshrc
-dot_tmux.conf
 dot_Brewfile
 .chezmoiscripts/
 docs/

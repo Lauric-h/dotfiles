@@ -57,13 +57,11 @@ brew "oven-sh/bun/bun", trusted: true
 # ==============================================================================
 brew "hunk"                        # Diff viewer for agent-authored changesets
 brew "can1357/tap/omp", trusted: true
-brew "herdr"
 
 # ==============================================================================
 # 🐚 SHELL & EDITOR (Zsh & Editors)
 # ==============================================================================
 brew "neovim"                      # Text editor
-brew "tmux"                        # Terminal multiplexer
 brew "lazygit"                     # TUI for Git
 brew "starship"                    # Cross-shell prompt
 brew "zsh-autosuggestions"         # Auto-suggestions for Zsh
@@ -77,9 +75,6 @@ brew "zsh-syntax-highlighting"     # Syntax highlighting for Zsh
 cask "firefox"
 cask "brave-browser"
 cask "slack"
-
-# Terminals
-cask "ghostty"
 
 # Dev Tools (GUI)
 cask "jetbrains-toolbox"           # JetBrains IDE manager
