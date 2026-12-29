@@ -1,11 +1,11 @@
 # ==============================================================================
 # 🗂️ TAPS & REPOSITORIES
 # ==============================================================================
-tap "homebrew/bundle"
 tap "can1357/tap" # oh-my-pi
 tap "jesseduffield/lazydocker"
 tap "oven-sh/bun"
 tap "shivammathur/php"
+tap "ynqa/tap"
 
 # ==============================================================================
 # 💻 CLI TOOLS (Core Utilities & Modern Alternatives)
@@ -20,7 +20,9 @@ brew "gnu-sed"                     # GNU version of sed
 brew "jq"                          # JSON processor
 brew "pv"                          # Pipe progress monitor
 brew "ripgrep"                     # Modern grep
+brew "superfile"                   # TUI file manager (spf)
 brew "tree"                        # Directory structure tree
+brew "ynqa/tap/vy"                 # TUI JSON/YAML explorer
 brew "zoxide"                      # Smarter cd command
 
 # ==============================================================================
