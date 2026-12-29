@@ -57,9 +57,8 @@ brew "rtk"                         # Token-saving CLI proxy for LLMs
 # ==============================================================================
 # 🌿 GIT
 # ==============================================================================
-brew "gh"                          # GitHub CLI (+ `gh extension install dlvhdr/gh-dash`)
+brew "gh"                          # GitHub CLI
 brew "git-delta"                   # Diff pager
-brew "hunk"                        # Diff viewer for agent-authored changesets
 brew "lazygit"                     # TUI for Git
 brew "worktrunk"                   # Git worktree manager (wt)
 
