@@ -45,7 +45,9 @@ brew "golangci-lint"
 
 # Node & JS Ecosystem
 brew "node"
-brew "yarn"
+
+# Python Ecosystem
+brew "uv"                          # Python versions + tools (uv tool install)
 
 # ==============================================================================
 # 🤖 AI & CODING AGENTS
