@@ -24,7 +24,7 @@ vim.diagnostic.config({
   },
 })
 
--- Pickers de diagnostics globaux (fonctionnent aussi avec nvim-lint / PHPStan sans LSP)
+-- Pickers de diagnostics globaux
 vim.keymap.set("n", "<leader>xd", function()
   Snacks.picker.diagnostics_buffer()
 end, { desc = "Diagnostics du buffer courant" })

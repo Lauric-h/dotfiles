@@ -40,7 +40,7 @@ vim.pack.add({
   "https://github.com/mason-org/mason-lspconfig.nvim",
   { src = "https://github.com/saghen/blink.cmp", version = vim.version.range("1.*") },
 
-  -- Formattage et lint
+  -- Formatage
   "https://github.com/stevearc/conform.nvim",
 
   -- Git & code review

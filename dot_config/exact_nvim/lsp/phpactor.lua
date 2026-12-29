@@ -6,7 +6,7 @@ return {
     -- Support Symfony (résolution des services/conteneur depuis var/cache)
     ["symfony.enabled"] = true,
 
-    -- Délégué à nvim-lint (PHPStan projet) et conform.nvim (PHP-CS-Fixer)
+    -- PHPStan lancé hors éditeur ; PHP-CS-Fixer délégué à conform.nvim
     ["language_server_phpstan.enabled"] = false,
     ["language_server_psalm.enabled"] = false,
     ["language_server_php_cs_fixer.enabled"] = false,
