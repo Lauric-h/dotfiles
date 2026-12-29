@@ -1,84 +1,94 @@
 # Dotfiles
 
-Personal macOS setup using **chezmoi** and **Homebrew**.
+macOS setup shared between two Macs (pro + perso), managed by **chezmoi** and **Homebrew**.
 
 ---
 
 ## 🚀 Install
 
 ```bash
+# 1. Homebrew: https://brew.sh
+# 2. SSH key + GitHub: see docs/install.md
 brew install chezmoi
-chezmoi init https://github.com/<your-username>/dotfiles.git
-chezmoi apply
+chezmoi init --apply git@github.com:Lauric-h/dotfiles.git
 ```
 
-### Specific installs
-Apps outside Homebrew (download from their sites): **Rex**, **Orca**.
+`chezmoi apply` deploys the dotfiles, then runs:
+- `brew bundle` on `~/.Brewfile` (re-runs whenever the Brewfile changes)
+- macOS defaults: keyboard, trackpad, Finder, Dock, ⌘Space freed for Tinycast (re-runs whenever the script changes)
 
-Agent skills (`~/.agents/skills`, managed by `npx skills`):
-```bash
-npx skills add -g archify.si
-npx skills add -g juliusbrussee/caveman
-npx skills add -g wondelai/skills        # clean-architecture, domain-driven-design, software-design-philosophy
-npx skills add -g vercel-labs/skills     # find-skills
-npx skills add -g DietrichGebert/ponytail
-rex skill setup                          # rex
-# orca-cli, orca-computer-use, orchestration: installed by Orca
-```
+Then follow the manual steps in [docs/install.md](docs/install.md).
 
-Install ponytail/caveman skills for omp
-```bash
-omp install omp-ponytail-caveman
-# then in omp
-/ponytail install-skills
-/caveman install-skills
-```
+### Pro / perso
+
+Only difference, by hostname (`dkt-saga` = pro):
+
+| | Pro | Perso |
+|---|---|---|
+| Docker runtime | Colima (`~/.colima`) | OrbStack |
 
 ---
 
-## 📦 Includes
+## 📦 Stack
 
-- fish + Starship + atuin
-- Neovim (vim.pack + Treesitter)
-- Homebrew packages (PHP, Node, Go, Docker, etc.)
+- **Terminal**: Rex (multiplexer) + Orca (agent worktrees) + OMP (coding agent)
+- **Shell**: fish + Starship + atuin + zoxide + fzf
+- **Editor**: Neovim (`vim.pack`, Treesitter, LSP via Mason, blink.cmp)
+- **Git**: gh, delta, lazygit, worktrunk
+- **Dev**: PHP 8.5 + Symfony CLI, Go, Node, uv, Docker
+- **Apps**: Firefox, Chrome, Slack, Bruno, Heynote, Tinycast
+
+Cheatsheet: [docs/terminal_cheatsheet.md](docs/terminal_cheatsheet.md).
 
 ---
 
-## 🔄 Update
+## 🔄 Daily use
 
-Add a tool:
-
+Edit a dotfile (source + apply):
 ```bash
-brew install <tool>
-chezmoi edit ~/.Brewfile
+chezmoi edit --apply ~/.config/fish/config.fish
 ```
 
-Update Neovim plugins:
-
+A tool rewrote its own config (e.g. OMP `config.yml`):
 ```bash
-nvim
-:lua vim.pack.update()
+chezmoi re-add
 ```
 
-Retrieve chezmoi changes:
+Add a tool (strict Brewfile: anything not listed gets removed by `cleanup`):
+```bash
+chezmoi edit --apply ~/.Brewfile    # brew bundle runs automatically
+```
+
+Remove tools not in the Brewfile:
+```bash
+brew bundle cleanup --file=~/.Brewfile          # dry run
+brew bundle cleanup --force --file=~/.Brewfile
+```
+
+Sync from the other Mac:
 ```bash
 chezmoi update
 ```
 
-Update brew apps:
+Update everything:
 ```bash
-brew bundle --file=~/.Brewfile
+brew update && brew upgrade
+nvim +'lua vim.pack.update()'      # review, then :write to apply
 ```
-
 
 ---
 
 ## 📁 Structure
 
 ```
-dot_config/
-dot_zshrc
-dot_Brewfile
-.chezmoiscripts/
-docs/
+.chezmoiscripts/   brew bundle + macOS defaults (run_onchange)
+.chezmoiignore     README/docs not deployed; .colima pro only
+dot_Brewfile.tmpl  Homebrew packages (pro/perso by hostname)
+dot_config/        fish, nvim, starship, atuin, git, gh, lazygit, superfile
+dot_omp/           OMP config, AGENTS.md, skills
+dot_orca/          Orca keybindings
+dot_colima/        Colima VM (pro)
+dot_docker/        docker compose/buildx CLI plugins
+dot_gitconfig, dot_ideavimrc, dot_zprofile
+docs/              install steps + cheatsheet
 ```

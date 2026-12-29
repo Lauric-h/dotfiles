@@ -25,9 +25,46 @@ require("mini.surround").setup({
   },
 })
 
--- 4. Statusline minimaliste (détecte automatiquement gitsigns et vim.diagnostic)
-require("mini.statusline").setup({
+-- 4. Statusline minimaliste (détecte automatiquement gitsigns et vim.diagnostic).
+-- Contenu par défaut + "recording @q" et touches en attente (%S), masqués par cmdheight=0.
+local statusline = require("mini.statusline")
+statusline.setup({
   use_icons = true,
+  content = {
+    active = function()
+      local mode, mode_hl = statusline.section_mode({ trunc_width = 120 })
+      local reg = vim.fn.reg_recording()
+      return statusline.combine_groups({
+        { hl = mode_hl, strings = { mode, reg ~= "" and ("recording @" .. reg) or "" } },
+        {
+          hl = "MiniStatuslineDevinfo",
+          strings = {
+            statusline.section_git({ trunc_width = 40 }),
+            statusline.section_diff({ trunc_width = 75 }),
+            statusline.section_diagnostics({ trunc_width = 75 }),
+            statusline.section_lsp({ trunc_width = 75 }),
+          },
+        },
+        "%<",
+        { hl = "MiniStatuslineFilename", strings = { statusline.section_filename({ trunc_width = 140 }) } },
+        "%=",
+        { hl = "MiniStatuslineFileinfo", strings = { "%S", statusline.section_fileinfo({ trunc_width = 120 }) } },
+        {
+          hl = mode_hl,
+          strings = {
+            statusline.section_searchcount({ trunc_width = 75 }),
+            statusline.section_location({ trunc_width = 75 }),
+          },
+        },
+      })
+    end,
+  },
+})
+vim.api.nvim_create_autocmd({ "RecordingEnter", "RecordingLeave" }, {
+  group = vim.api.nvim_create_augroup("StatuslineRecording", { clear = true }),
+  callback = function()
+    vim.schedule(function() vim.cmd.redrawstatus() end) -- reg_recording() n'est à jour qu'après l'événement
+  end,
 })
 
 -- 5. Sauts rapides à l'écran (/, n, N, *, # restent 100 % natifs Vim)

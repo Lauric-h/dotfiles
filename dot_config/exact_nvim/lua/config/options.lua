@@ -39,6 +39,7 @@ opt.timeoutlen = 300 -- Réactivité pour which-key
 
 -- Cmdline flottante native (ui2) centrée par tiny-cmdline.nvim : doit précéder vim.pack.add
 opt.cmdheight = 0
+opt.showcmdloc = "statusline" -- Touches en attente (d2, "a…) dans la statusline, invisible sinon avec cmdheight=0
 require("vim._core.ui2").enable({})
 
 -- Diff natif amélioré
