@@ -2,9 +2,9 @@
 # 🗂️ TAPS & REPOSITORIES
 # ==============================================================================
 tap "can1357/tap" # oh-my-pi
+tap "fluxcd/tap", trusted: true
 tap "jesseduffield/lazydocker"
 tap "oven-sh/bun"
-tap "shivammathur/php"
 tap "ynqa/tap"
 
 # ==============================================================================
@@ -22,7 +22,7 @@ brew "pv"                          # Pipe progress monitor
 brew "ripgrep"                     # Modern grep
 brew "superfile"                   # TUI file manager (spf)
 brew "tree"                        # Directory structure tree
-brew "ynqa/tap/vy"                 # TUI JSON/YAML explorer
+brew "ynqa/tap/vy", trusted: true  # TUI JSON/YAML explorer
 brew "zoxide"                      # Smarter cd command
 
 # ==============================================================================
@@ -35,11 +35,13 @@ brew "lazysql"                     # TUI Database manager
 # Containers
 brew "colima", restart_service: :changed
 brew "docker"
+brew "docker-buildx"
 brew "docker-compose"
 brew "jesseduffield/lazydocker/lazydocker", trusted: true
+brew "fluxcd/tap/flux@0.41", trusted: true, link: true # FluxCD CLI (GitOps)
 
 # PHP Ecosystem
-brew "php@8.5", link: true         # composer pulls latest php as unlinked dependency
+brew "php@8.5", link: true         # composer pulls core php (latest) as unlinked dependency
 brew "composer"
 brew "symfony-cli"
 
@@ -56,6 +58,8 @@ brew "oven-sh/bun/bun", trusted: true
 # 🤖 AI & CODING AGENTS
 # ==============================================================================
 brew "can1357/tap/omp", trusted: true
+brew "ollama"                      # Local LLMs
+brew "rtk"                         # Token-saving CLI proxy for LLMs
 
 # ==============================================================================
 # 🌿 GIT
@@ -85,6 +89,7 @@ cask "brave-browser"
 cask "slack"
 
 # Dev Tools (GUI)
+cask "bruno"                       # API client
 cask "jetbrains-toolbox"           # JetBrains IDE manager
 cask "mitmproxy"                   # HTTP/S traffic interceptor
 
@@ -98,8 +103,3 @@ cask "hyperkey"                    # Caps Lock remap tool
 # ==============================================================================
 cask "font-fira-code-nerd-font"
 cask "font-jetbrains-mono-nerd-font"
-
-# ==============================================================================
-# 📦 EXTERNAL PACKAGE MANAGERS (Go & NPM)
-# ==============================================================================
-npm "pi-caveman"
