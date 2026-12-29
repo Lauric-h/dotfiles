@@ -3,8 +3,6 @@
 # ==============================================================================
 tap "can1357/tap" # oh-my-pi
 tap "fluxcd/tap", trusted: true
-tap "jesseduffield/lazydocker"
-tap "oven-sh/bun"
 tap "ynqa/tap"
 
 # ==============================================================================
@@ -29,15 +27,11 @@ brew "zoxide"                      # Smarter cd command
 # 🛠️ DEVELOPER TOOLS & LANGUAGES
 # ==============================================================================
 
-# Databases (MySQL & Redis run in Docker)
-brew "lazysql"                     # TUI Database manager
-
 # Containers
 brew "colima", restart_service: :changed
 brew "docker"
 brew "docker-buildx"
 brew "docker-compose"
-brew "jesseduffield/lazydocker/lazydocker", trusted: true
 brew "fluxcd/tap/flux@0.41", trusted: true, link: true # FluxCD CLI (GitOps)
 
 # PHP Ecosystem
@@ -52,7 +46,6 @@ brew "golangci-lint"
 # Node & JS Ecosystem
 brew "node"
 brew "yarn"
-brew "oven-sh/bun/bun", trusted: true
 
 # ==============================================================================
 # 🤖 AI & CODING AGENTS
@@ -91,12 +84,10 @@ cask "slack"
 # Dev Tools (GUI)
 cask "bruno"                       # API client
 cask "jetbrains-toolbox"           # JetBrains IDE manager
-cask "mitmproxy"                   # HTTP/S traffic interceptor
 
 # Productivity & Utilities
 cask "tinycast"                    # Launcher / Spotlight replacement
 cask "heynote"                     # Developer scratchpad
-cask "hyperkey"                    # Caps Lock remap tool
 
 # ==============================================================================
 # fonts FONTS (Nerd Fonts)
