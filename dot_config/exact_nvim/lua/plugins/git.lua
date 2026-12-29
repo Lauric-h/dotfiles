@@ -51,9 +51,10 @@ require("gitsigns").setup({
 require("diffbandit").setup({})
 
 map("n", "<leader>dd", "<cmd>DiffBandit<cr>", { desc = "DiffBandit: Ouvrir la vue diff" })
-map("n", "<leader>dm", "<cmd>DiffBandit ...<cr>", { desc = "DiffBandit: Comparer avec main" })
-map("n", "<leader>dc", "<cmd>DiffBandit ...<cr>", { desc = "DiffBandit: Résoudre les conflits" })
-map("n", "<leader>dh", "<cmd>DiffBandit ...<cr>", { desc = "DiffBandit: Historique / log visuel" })
+-- À activer après vérification de la syntaxe exacte via `:DiffBandit <Tab>` ou `:help diffbandit` :
+-- map("n", "<leader>dm", "<cmd>DiffBandit ...<cr>", { desc = "DiffBandit: Comparer avec main" })
+-- map("n", "<leader>dc", "<cmd>DiffBandit ...<cr>", { desc = "DiffBandit: Résoudre les conflits" })
+-- map("n", "<leader>dh", "<cmd>DiffBandit ...<cr>", { desc = "DiffBandit: Historique / log visuel" })
 
 -- 3. Couche opérations Git & rebase interactif (neogit)
 local neogit = require("neogit")

@@ -3,7 +3,7 @@ theme:
   dark: titanium
 setupVersion: 3
 modelRoles:
-  default: github-copilot/gpt-6-luna:high
+  default: github-copilot/claude-opus-5.5:high
   slow: github-copilot/gemini-4-neon-1m:high
   plan: github-copilot/gemini-4-neon-1m:high
   judge: github-copilot/claude-sonnet-5.5:medium
@@ -17,4 +17,3 @@ dev:
 hideThinkingBlock: true
 update:
   auto: true
-
