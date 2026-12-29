@@ -25,7 +25,7 @@ omp install omp-ponytail-caveman
 
 ## 📦 Includes
 
-- zsh + Starship
+- fish + Starship + atuin
 - Neovim (lazy.nvim + Treesitter)
 - Homebrew packages (PHP, Node, Go, Docker, etc.)
 

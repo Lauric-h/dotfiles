@@ -59,13 +59,13 @@ brew "hunk"                        # Diff viewer for agent-authored changesets
 brew "can1357/tap/omp", trusted: true
 
 # ==============================================================================
-# 🐚 SHELL & EDITOR (Zsh & Editors)
+# 🐚 SHELL & EDITOR (Fish & Editors)
 # ==============================================================================
 brew "neovim"                      # Text editor
 brew "lazygit"                     # TUI for Git
+brew "fish"                        # Shell
 brew "starship"                    # Cross-shell prompt
-brew "zsh-autosuggestions"         # Auto-suggestions for Zsh
-brew "zsh-syntax-highlighting"     # Syntax highlighting for Zsh
+brew "atuin"                       # Shell history
 
 # ==============================================================================
 # 🖥️ GUI APPLICATIONS (Casks)
