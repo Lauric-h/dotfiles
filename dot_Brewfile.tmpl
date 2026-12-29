@@ -28,7 +28,9 @@ brew "zoxide"                      # Smarter cd command
 # ==============================================================================
 
 # Containers
-brew "colima", restart_service: :changed
+{{- if eq .chezmoi.hostname "dkt-saga" }}
+brew "colima", restart_service: :changed  # pro only
+{{- end }}
 brew "docker"
 brew "docker-buildx"
 brew "docker-compose"

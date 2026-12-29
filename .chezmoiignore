@@ -1,2 +1,3 @@
 README.md
 docs
+{{ if ne .chezmoi.hostname "dkt-saga" }}.colima{{ end }}
