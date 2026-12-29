@@ -1,6 +1,5 @@
 /opt/homebrew/bin/brew shellenv fish | source
-# fish_add_path skips missing dirs (mysql@8.0 only on pro)
-fish_add_path -g ~/.local/bin /opt/homebrew/opt/mysql@8.0/bin /opt/homebrew/opt/gnu-sed/libexec/gnubin
+fish_add_path -g ~/.local/bin /opt/homebrew/opt/gnu-sed/libexec/gnubin
 
 set -gx EDITOR nvim
 

@@ -29,9 +29,7 @@ brew "zoxide"                      # Smarter cd command
 # 🛠️ DEVELOPER TOOLS & LANGUAGES
 # ==============================================================================
 
-# Databases & Caching
-brew "mysql@8.0", start_service: true
-brew "redis", start_service: true
+# Databases (MySQL & Redis run in Docker)
 brew "lazysql"                     # TUI Database manager
 
 # Containers
@@ -57,15 +55,22 @@ brew "oven-sh/bun/bun", trusted: true
 # ==============================================================================
 # 🤖 AI & CODING AGENTS
 # ==============================================================================
-brew "hunk"                        # Diff viewer for agent-authored changesets
 brew "can1357/tap/omp", trusted: true
+
+# ==============================================================================
+# 🌿 GIT
+# ==============================================================================
+brew "gh"                          # GitHub CLI (+ `gh extension install dlvhdr/gh-dash`)
+brew "git-delta"                   # Diff pager
+brew "hunk"                        # Diff viewer for agent-authored changesets
+brew "lazygit"                     # TUI for Git
+brew "worktrunk"                   # Git worktree manager (wt)
 
 # ==============================================================================
 # 🐚 SHELL & EDITOR (Fish & Editors)
 # ==============================================================================
 brew "neovim"                      # Text editor
 brew "tree-sitter-cli"             # Treesitter parsers build (nvim)
-brew "lazygit"                     # TUI for Git
 brew "fish"                        # Shell
 brew "starship"                    # Cross-shell prompt
 brew "atuin"                       # Shell history

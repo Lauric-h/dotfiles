@@ -1,0 +1,21 @@
+gui:
+  showIcons: true
+  nerdFontsVersion: "3"
+  border: rounded
+  showBottomLine: false
+
+git:
+  pagers:
+    - colorArg: always
+      pager: delta --dark --paging=never --line-numbers
+
+keybinding:
+  universal:
+    prevBlock-alt: h
+    nextBlock-alt: l
+    togglePanel: <tab>
+    scrollLeft: <disabled>
+    scrollRight: <disabled>
+    prevTab: H
+    nextTab: L
+    filteringMenu: /
