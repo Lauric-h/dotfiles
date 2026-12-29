@@ -30,6 +30,8 @@ brew "zoxide"                      # Smarter cd command
 # Containers
 {{- if eq .chezmoi.hostname "dkt-saga" }}
 brew "colima", restart_service: :changed  # pro only
+{{- else }}
+cask "orbstack"                           # perso only
 {{- end }}
 brew "docker"
 brew "docker-buildx"
@@ -81,12 +83,11 @@ brew "atuin"                       # Shell history
 
 # Browsers & Communication
 cask "firefox"
-cask "brave-browser"
+cask "google-chrome"
 cask "slack"
 
 # Dev Tools (GUI)
 cask "bruno"                       # API client
-cask "jetbrains-toolbox"           # JetBrains IDE manager
 
 # Productivity & Utilities
 cask "tinycast"                    # Launcher / Spotlight replacement
