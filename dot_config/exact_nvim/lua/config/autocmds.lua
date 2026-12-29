@@ -23,7 +23,7 @@ autocmd("FileChangedShellPost", {
 autocmd("TextYankPost", {
   group = augroup("HighlightYank", { clear = true }),
   callback = function()
-    vim.hl.on_yank({ timeout = 150 })
+    vim.hl.hl_op({ timeout = 150 })
   end,
 })
 

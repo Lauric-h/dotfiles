@@ -81,3 +81,38 @@ require("which-key").setup({
 
 -- 7. Rendu Markdown inline (pratique pour relire les plans OMP)
 require("render-markdown").setup({})
+
+-- 8. Paires automatiques () [] {} "" ''
+require("mini.pairs").setup()
+
+-- 9. Sortir d'une paire avec <Tab> / <S-Tab>.
+-- blink.cmp (preset default) garde <Tab> pour sauter dans les snippets et appelle ce mapping en fallback.
+require("tabout").setup({
+  tabkey = "<Tab>",
+  backwards_tabkey = "<S-Tab>",
+  act_as_tab = true,
+  completion = false, -- blink.cmp n'utilise pas <Tab> pour naviguer dans le menu
+})
+
+-- 10. Déplacer lignes / sélection.
+-- Visuel : H/J/K/L (Alt+hjkl produit des caractères spéciaux sous macOS AZERTY). Normal : Alt+hjkl par défaut.
+require("mini.move").setup({
+  mappings = {
+    left = "H",
+    right = "L",
+    down = "J",
+    up = "K",
+  },
+})
+
+-- 11. TODO / FIXME / HACK / NOTE surlignés et navigables
+require("todo-comments").setup()
+vim.keymap.set("n", "]t", function() require("todo-comments").jump_next() end, { desc = "TODO suivant" })
+vim.keymap.set("n", "[t", function() require("todo-comments").jump_prev() end, { desc = "TODO précédent" })
+vim.keymap.set("n", "<leader>ft", function() require("snacks").picker.todo_comments() end, { desc = "Rechercher les TODO" })
+
+-- 12. Cmdline centrée (ui2 activé dans config.options) ; le menu blink.cmp suit la fenêtre
+local tiny_cmdline = require("tiny-cmdline")
+tiny_cmdline.setup({
+  on_reposition = tiny_cmdline.adapters.blink,
+})
