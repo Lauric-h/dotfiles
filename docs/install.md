@@ -5,7 +5,7 @@ Fresh Mac, in order. Everything not listed here is automated by `chezmoi apply`.
 ## 1. macOS
 
 - Apple ID + iCloud, system updates
-- Keyboard › Keyboard Shortcuts › Modifier Keys: swap **Control** and **Fn** (set per keyboard)
+- Keyboard › Keyboard Shortcuts › Modifier Keys: swap **Control** and **Fn** (set per keyboard); leave **Caps Lock** on *Caps Lock*, any remap blocks Tinycast's Hyper key
 
 ## 2. Homebrew, SSH key, GitHub
 
