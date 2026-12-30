@@ -4,14 +4,11 @@
 # @raycast.title Caffeinate Status
 # @raycast.mode silent
 # @raycast.needsConfirmation false
-# @raycast.description Show whether Caffeinate keeps the Mac awake, and for how long
+# @raycast.description Show whether Caffeinate keeps the Mac awake
 
-state="${TMPDIR:-/tmp}/tinycast-caffeinate" # written by caffeinate.sh
-read -r pid end 2>/dev/null <"$state"
-if [ -z "$pid" ] || ! ps -p "$pid" -o comm= | grep -q 'caffeinate$'; then
-  echo "Not caffeinated"
-elif [ "$end" = 0 ]; then
-  echo "Caffeinated until toggled off"
+pid=$(cat "${TMPDIR:-/tmp}/tinycast-caffeinate.pid" 2>/dev/null) # written by caffeinate.sh
+if [ -n "$pid" ] && ps -p "$pid" -o comm= | grep -q 'caffeinate$'; then
+  echo "Caffeinated"
 else
-  echo "Caffeinated: $(((end - $(date +%s) + 59) / 60)) min left (until $(date -r "$end" +%H:%M))"
+  echo "Not caffeinated"
 fi
