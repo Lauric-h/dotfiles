@@ -72,6 +72,8 @@ First `nvim` launch installs plugins (`vim.pack`), Treesitter parsers and LSP se
   - Hotkey: ⌘Space (Spotlight's shortcut is already disabled)
   - Settings › General › Hyper Key: **Caps Lock**, with *Include Shift*
   - Window management and app shortcuts on Hyper
+  - Settings › Commands: enable Custom Commands, then **Import Raycast Scripts** from `~/.config/tinycast/scripts` (Caffeinate, Decaffeinate, Kill Application)
+  - Settings › Quicklinks: enable, then **Import Quicklinks** from `~/.config/tinycast/quicklinks.json` (Google Search, also offered as fallback for any typed text)
 - **Dock**: remove unused apps
 - **Finder**: pin project directories in the sidebar
 - **Keyboard › Keyboard Shortcuts › App Shortcuts**: remap ⌘Q

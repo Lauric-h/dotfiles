@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "quicklinks": [
+    {
+      "name": "Google Search",
+      "link": "https://www.google.com/search?q={argument name=\"Query\"}"
+    }
+  ]
+}
