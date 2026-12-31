@@ -69,9 +69,8 @@ First `nvim` launch installs plugins (`vim.pack`), Treesitter parsers and LSP se
 ## 8. Manual settings
 
 - **Tinycast**
-  - Hotkey: ⌘Space (Spotlight's shortcut is already disabled)
-  - Settings › General › Hyper Key: **Caps Lock**, with *Include Shift*
-  - Window management and app shortcuts on Hyper
+  - Settings › Backup › Settings File: turn on **Sync settings file**, then choose **Import**. It loads `~/.config/tinycast/settings.json` (symlink into the chezmoi repo): ⌘Space hotkey, Hyper key on Caps Lock with Shift, app shortcuts (`✦R` Rex, `✦O` Orca, `✦F` Firefox, `✦C` Chrome, `✦S` Slack, `✦E` Finder, `✦N` Notes), window management
+  - Later changes made in Tinycast land directly in the repo: commit them from `chezmoi cd`
   - Settings › Commands: enable Custom Commands, then **Import Raycast Scripts** from `~/.config/tinycast/scripts` (Caffeinate toggle, Caffeinate Status, Kill Application); turn on **Show confirmation** on each to see their message
   - Settings › Quicklinks: enable, then **Import Quicklinks** from `~/.config/tinycast/quicklinks.json` (Google Search, also offered as fallback for any typed text)
 - **Dock**: remove unused apps
