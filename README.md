@@ -61,8 +61,8 @@ chezmoi edit --apply ~/.Brewfile    # brew bundle runs automatically
 
 Remove tools not in the Brewfile:
 ```bash
-brew bundle cleanup --file=~/.Brewfile          # dry run
-brew bundle cleanup --force --file=~/.Brewfile
+brew bundle cleanup --global          # dry run (--global = ~/.Brewfile)
+brew bundle cleanup --global --force
 ```
 
 Sync from the other Mac:
