@@ -34,9 +34,9 @@ Only difference, by hostname (`dkt-saga` = pro):
 - **Terminal**: Rex (multiplexer) + Orca (agent worktrees) + OMP (coding agent)
 - **Shell**: fish + Starship + atuin + zoxide + fzf
 - **Editor**: Neovim (`vim.pack`, Treesitter, LSP via Mason, blink.cmp)
-- **Git**: gh, delta, lazygit, worktrunk
+- **Git**: gh, delta, lazygit, sem, worktrunk
 - **Dev**: PHP 8.5 + Symfony CLI, Go, Node, uv, Docker
-- **Apps**: Firefox, Chrome, Slack, Bruno, Heynote, Tinycast
+- **Apps**: Firefox, Chrome, Slack, Bruno, Sequel Ace, Heynote, Tinycast
 
 Cheatsheet: [docs/terminal_cheatsheet.md](docs/terminal_cheatsheet.md).
 
