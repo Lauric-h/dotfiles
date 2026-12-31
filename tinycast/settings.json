@@ -198,18 +198,7 @@
     "enabled": false,
     "menuSearchShowsAppleMenu": false,
     "menuSearchDisabledApps": [],
-    "commands": {
-      "switch-windows": {
-        "shortcut": "cmd+l",
-        "alias": null,
-        "showInLauncher": true
-      },
-      "switch-windows-backwards": {
-        "shortcut": "cmd+h",
-        "alias": null,
-        "showInLauncher": true
-      }
-    }
+    "commands": {}
   },
   "windowManagement": {
     "enabled": true,
